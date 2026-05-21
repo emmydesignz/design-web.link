@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emmy Designs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    
+    <header>
+    <nav class="navbar">
+        <h1 class="logo">Emmy Designs</h1>
+
+        <!-- Hamburger Icon -->
+        <div class="hamburger" id="hamburger">
+            ☰
+        </div>
+
+        <!-- Nav Links -->
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <!-- Hero Section -->
+    <section id="home">
+        <div>
+            <h2>Creative Graphic Designer & Website Developer</h2>
+
+            <p>
+                I create professional graphic designs and modern websites
+                for businesses, brands, and individuals.
+            </p>
+
+            <a href="https://wa.me/2349132250718" target="_blank">
+                Reach Me on WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            Welcome to Emmy Designs. My name is Odeh Emmanuel, I specialize in creating beautiful
+            graphic designs and modern websites that help businesses grow online.
+            My work speaks volume for your brand and motivates clients and partners
+            to do more with you, with our eyecatching designs, we aim to grow and elevate 
+            your brand the best possible way we can.
+        </p>
+
+        <p>
+            From social media designs to full website development,
+            I deliver creative and professional solutions.
+        </p>
+
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+
+        <h2>My Services</h2>
+
+        <!-- Graphic Design -->
+        <div>
+
+            <h3>Graphic Design</h3>
+
+            <ul>
+                <li>Social Media Designs</li>
+                <li>Marriage Cards</li>
+                <li>Business Cards</li>
+                <li>Logo Designs</li>
+                <li>Editing of pictures and decouments</li>
+            </ul>
+
+        </div>
+
+        <!-- Website Development -->
+        <div>
+
+            <h3>Website Development</h3>
+
+            <ul>
+                <li>Broker Websites</li>
+                <li>Consignment Websites</li>
+                <li>NFT Websites</li>
+                <li>Courier Websites</li>
+                <li>Shipment Websites and more</li>
+            </ul>
+
+        </div>
+
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio">
+
+        <h2>Portfolio</h2>
+
+        <div>
+
+            <div>
+                <h3>Graphic Design Projects</h3>
+                <p>Professional and creative visual designs for brands.</p>
+                <img src="/LEARN/3.jpg" alt="image" width="170px">
+                <img src="/LEARN/7.jpg" alt="image" width="150px">
+            </div>
+
+            <div>
+                <h3>Website Projects</h3>
+                <p>Modern and responsive websites for businesses.</p>
+                <img src="/LEARN/file_00000000d7b071f49a8204cc6a6f54a9.png" alt="image" width="200px">
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+        <p>
+            LET'S WORK TOGETHER ON YOUR NEXT PROJECT.  <br>
+            We aim to bring unlimited growth to your brand.
+        </p>
+
+        <div>
+
+            <h3>PHONE</h3>
+            <p>09011018188</p>
+
+            <h3>WHATSAPP</h3>
+            <p>09132250718</p>
+
+            <h3>EMAIL ADDRESS</h3>
+            <p>youngemmanuel108@gmail.com</p>
+
+        </div>
+
+        <div>
+
+            <a href="https://wa.me/2349132250718" target="_blank">
+                Chat on WhatsApp
+            </a>
+
+        </div>
+
+        <!-- Contact Form -->
+
+        <form id="contactForm">
+
+        <form>
+        <div>
+            <label>Full Name</label><br>
+            <input type="text" id="name" placeholder="Enter your name" required>
+        </div>
+
+        <br>
+
+        <div>
+            <label>Email Address</label><br>
+            <input type="email" id="email" placeholder="Enter your email" required>
+        </div>
+
+        <br>
+
+        <div>
+            <label>Message</label><br>
+            <textarea id="message" rows="5" placeholder="Write your message" required></textarea>
+        </div>
+
+        <br>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Emmy Designs. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <a href="https://wa.me/2349132250718"
+   class="whatsapp-float"
+   target="_blank">
+   💬
+    </a>
+
+
+    <!-- JavaScript -->
+<script>
+
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let message = document.getElementById("message").value;
+
+    let whatsappMessage =
+`Hello Emmy Designs,
+
+Name: ${name}
+Email: ${email}
+
+Message:
+${message}`;
+
+    let whatsappURL =
+"https://wa.me/2349132250718?text=" + encodeURIComponent(whatsappMessage);
+
+    window.open(whatsappURL, "_blank");
+
+});
+
+
+
+const sections = document.querySelectorAll("section");
+
+window.addEventListener("scroll", () => {
+
+    sections.forEach(section => {
+
+        const sectionTop = section.getBoundingClientRect().top;
+
+        if(sectionTop < window.innerHeight - 100){
+            section.classList.add("show");
+        }
+
+    });
+
+});
+
+
+    const hamburger = document.getElementById("hamburger");
+    const navLinks = document.getElementById("navLinks");
+
+    hamburger.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+    });
+
+</script>
+
+
+    
+
+
+
+</body>
+</html>
